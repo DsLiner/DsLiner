@@ -1,33 +1,49 @@
-# Hyun-geun Kim, Ph.D. · 김현근
+# Hyun-geun Kim (김현근) · [Ph.D.](https://kau.dcollection.net/srch/srchDetail/200000746083)
 
-I study how AI agents learn to make decisions in simulations. I also build software and write about AI research in English and Korean.
+**English** · [한국어](https://github.com/DsLiner/DsLiner/blob/main/README.ko.md) · [Website](https://dsliner.github.io/) · [Publications](https://dsliner.github.io/#publications)
 
-시뮬레이션 환경에서 AI 에이전트가 의사결정을 학습하는 과정을 연구합니다. 소프트웨어를 만들고, AI 논문의 방법과 실험 결과를 한국어와 영어로 풀어 씁니다.
+**AI Agent Researcher · Software Engineer**
 
-[Research homepage](https://dsliner.github.io/) · [연구자 홈페이지](https://dsliner.github.io/ko/) · [Google Scholar](https://scholar.google.com/citations?user=rq7bsrAAAAAJ) · [ORCID](https://orcid.org/0000-0002-9688-3199)
+I’m Hyun-geun Kim (DsLiner). I research AI agents and build software for everyday tasks. I use reinforcement learning to teach agents how to make decisions in simulations.
 
-## AI Briefing · AI 브리핑
+## [Projects](https://dsliner.github.io/#projects)
 
-[Read in English](https://research-briefing-papers.dsliner.chatgpt.site/?lang=en) · [한국어로 읽기](https://research-briefing-papers.dsliner.chatgpt.site/?lang=ko) · [GitHub](https://github.com/DsLiner/research-briefing-papers)
+<a href="https://research-briefing-papers.dsliner.chatgpt.site/?lang=en"><img align="right" width="22%" src="https://dsliner.github.io/ai-briefing/assets/card-en.webp" alt="AI Research Briefing"></a>
 
-Each day I break down the question behind a paper, how the authors tested their idea, and what the results can tell us.  
-매일 논문이 던진 질문에서 출발해 실험 방법과 결과, 그리고 그 결과를 어디까지 믿을 수 있는지 살펴봅니다.
+### [AI Research Briefing](https://research-briefing-papers.dsliner.chatgpt.site/?lang=en) · Updated daily
 
-**Agent Lightning** · Can you train an existing AI agent without rewriting it?  
-[Read the walkthrough](https://research-briefing-papers.dsliner.chatgpt.site/paper/2508.03680?lang=en) · [기존 에이전트를 뜯어고치지 않고도 학습시킬 수 있을까?](https://research-briefing-papers.dsliner.chatgpt.site/paper/2508.03680?lang=ko)
+Explore the methods, results, and limitations of trending AI papers.
 
-## Selected research · 주요 연구
+**Agent Lightning** · [Can an existing agent learn from rewards without a complete rewrite?](https://research-briefing-papers.dsliner.chatgpt.site/paper/2508.03680?lang=en)
 
-- [Design of AI-CGF for Analysis and Training in Warship Combat M&S](https://doi.org/10.1109/ACCESS.2025.3600862) — *IEEE Access*, 2025  
-  함정 전투 시뮬레이션에서 분석과 훈련에 쓰이는 AI 에이전트를 설계했습니다.
-- [Mitigating Language Confusion for Multimodal Foundation Models via Confusion-Aware Preference Optimization Pipeline](https://doi.org/10.1109/ICCVW69036.2025.00439) — *ICCV Workshops*, 2025  
-  멀티모달 모델이 요청과 다른 언어로 답하는 문제를 줄이기 위해 선호도 최적화 방법을 연구했습니다.
+[Briefing source code](https://github.com/DsLiner/research-briefing-papers/blob/main/README.md) · [Briefing RSS](https://research-briefing-papers.dsliner.chatgpt.site/rss.en.xml)<br clear="all">
 
-[All publications](https://dsliner.github.io/#publications) · [전체 연구 실적](https://dsliner.github.io/ko/#publications)
+<a href="https://dsliner.github.io/diskferry/"><img align="right" width="22%" src="https://dsliner.github.io/diskferry/assets/card-en.webp" alt="DiskFerry"></a>
 
-## DiskFerry
+### [DiskFerry](https://dsliner.github.io/diskferry/) · Coming to Google Play
 
-Read and write files on NTFS drives from an Android phone.  
-안드로이드 스마트폰에 연결한 NTFS 드라이브에서 파일을 읽고 쓸 수 있습니다.
+Save files to an NTFS drive connected to your Android phone.
 
-[Project](https://dsliner.github.io/diskferry/) · [프로젝트 소개](https://dsliner.github.io/diskferry/ko/) · [NTFS engine](https://github.com/DsLiner/DiskFerry-engine)
+[NTFS engine source code](https://github.com/DsLiner/DiskFerry-engine/blob/main/README.md)<br clear="all">
+
+**AI Research Briefing guides**
+
+[AI agents](https://research-briefing-papers.dsliner.chatgpt.site/topics/agents?lang=en) · [RAG](https://research-briefing-papers.dsliner.chatgpt.site/topics/rag?lang=en) · [vLLM &amp; GPU](https://research-briefing-papers.dsliner.chatgpt.site/topics/runtime?lang=en) · [Model evaluation](https://research-briefing-papers.dsliner.chatgpt.site/topics/benchmark?lang=en) · [Reinforcement learning](https://research-briefing-papers.dsliner.chatgpt.site/topics/rl?lang=en) · [Evolutionary learning](https://research-briefing-papers.dsliner.chatgpt.site/topics/evolution?lang=en)
+
+## Publications
+
+[Google Scholar](https://scholar.google.com/citations?user=rq7bsrAAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-9688-3199) · [Publications RSS](https://dsliner.github.io/rss.xml)
+
+- [Design of AI-CGF for Analysis and Training in Warship Combat M&amp;S](https://doi.org/10.1109/ACCESS.2025.3600862)<br>
+  *IEEE Access 13, 146786–146793 · 2025*<br>
+  We designed AI agents for warship simulations used in combat analysis and training.
+
+- [Mitigating Language Confusion for Multimodal Foundation Models via Confusion-Aware Preference Optimization Pipeline](https://doi.org/10.1109/ICCVW69036.2025.00439)<br>
+  *IEEE/CVF ICCV Workshops · MMFM, 4224–4233 · 2025*<br>
+  We used preference optimization to help multimodal models answer in the language the user requested.
+
+[Design of AI-CGF Agent for defense M&amp;S](https://kau.dcollection.net/srch/srchDetail/200000746083) · Korea Aerospace University, Ph.D. (2024)
+
+[View all 19 publications](https://dsliner.github.io/#publications)
+
+<!-- Generated by render.mjs · 6f7b3b36f87d886a7148ad3cc2d6456454f159020b48d82a601a4b66ee175e1b -->
