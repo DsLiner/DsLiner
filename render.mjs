@@ -35,7 +35,7 @@ const papers = highlights.map(item => {
 });
 if (thesis?.type !== 'thesis' || !Number.isInteger(thesis.year)) throw Error('Check dissertation');
 const folders = new Set(projects.map(p => p.folder));
-if (!folders.has('ai-briefing') || !folders.has('diskferry') || folders.size !== projects.length) {
+if (!folders.has('ai-briefing') || !folders.has('diskcargo') || folders.size !== projects.length) {
   throw Error('Review project links before publishing');
 }
 function text(value) {
@@ -89,7 +89,7 @@ function profile(lang) {
       lines.push(link(ko ? '브리핑 소스 코드' : 'Briefing source code', repoLink('research-briefing-papers', lang)) +
         ' · ' + link(t.topicsFeed, new URL(ko ? '/rss.xml' : '/rss.en.xml', briefing).href));
     }
-    if (p.folder === 'diskferry') lines.push(link(t.disk.engine, repoLink('DiskFerry-engine', lang)));
+    if (p.folder === 'diskcargo') lines.push(link(t.disk.engine, repoLink('DiskCargo-engine', lang)));
     return lines.join('\n\n') + '<br clear="all">';
   });
   if (papers.some(({paper}) => !Number.isInteger(paper.year))) throw Error('Check publication dates');
