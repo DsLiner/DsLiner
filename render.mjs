@@ -121,7 +121,9 @@ function profile(lang) {
   });
   const softwareList = software.map(s => {
     if (!/^C-\d{4}-\d{6}$/.test(s.number)) throw Error('Check software registration');
-    return '- ' + link(local(s.title), site + '#software-' + s.number) + ' · ' + text(local(s.owner)) +
+    const owner = text(local(s.owner)) + (s.nameChange ? ' → ' + text(local(s.nameChange.name)) +
+      ' (' + text(t.ip.nameChange) + ' ' + text(s.nameChange.date) + ')' : '');
+    return '- ' + link(local(s.title), site + '#software-' + s.number) + ' · ' + owner +
       '<br>\n  ' + text(local(s.role));
   });
   const output = [
