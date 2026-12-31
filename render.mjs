@@ -62,14 +62,22 @@ for (const s of software) {
   checkCredits(s.contributors, s.number);
   const source = new URL(s.creditUrl);
   if (source.protocol !== 'https:' || source.username || source.password) throw Error('Check public credits for ' + s.number);
+  if (s.creditType === 'coauthor' && (source.origin !== 'https://www.cros.or.kr' ||
+      source.searchParams.get('regId') !== s.number || s.contributors.length < 2)) {
+    throw Error('Check co-author registration for ' + s.number);
+  }
 }
 
 function ipLabels(lang) {
-  const {counts, nav, title, patentsOnly} = locales[lang].ip;
+  const t = locales[lang].ip;
+  const {counts, nav, title, patentsOnly} = t;
+  const coauthors = software.every(s => s.creditType === 'coauthor');
   const count = (type, n) => counts[type][n === 1 ? 0 : 1].replace('{n}', String(n));
   const types = patents.map(p => p.grant ? 'grant' : p.decision ? 'decision' : 'publication');
   return {
     nav:software.length ? nav : patentsOnly,
+    work:coauthors ? t.work : t.contributions,
+    softwareNote:coauthors ? t.softwareNote : t.contributionsNote,
     title:software.length ? title : patentsOnly,
     patents:['grant','decision','publication'].filter(type => types.includes(type))
       .map(type => count(type, types.filter(t => t === type).length)).join(' · '),
@@ -136,6 +144,11 @@ function profile(lang) {
   });
   const softwareList = software.map(s => {
     if (!/^C-\d{4}-\d{6}$/.test(s.number)) throw Error('Check software registration');
+    if (s.creditType === 'coauthor') {
+      const authors = s.contributors.map(name => isKim(name) ? '**' + text(name) + '**' : text(name));
+      return '- ' + link(local(s.title), site + '#software-' + s.number) + ' · ' + text(s.registered) +
+        ' · ' + link(s.number, s.creditUrl) + '<br>\n  ' + text(t.ip.coauthors) + ' · ' + authors.join(', ');
+    }
     const owner = text(local(s.owner)) + (s.nameChange ? ' → ' + text(local(s.nameChange.name)) +
       ' (' + text(t.ip.nameChange) + ' ' + text(s.nameChange.date) + ')' : '');
     return '- ' + link(local(s.title), site + '#software-' + s.number) + ' · ' + owner +
@@ -160,8 +173,8 @@ function profile(lang) {
     '<details>\n<summary>' + text(ko ? '특허 목록 보기' : 'View patent records') + '</summary>\n\n' +
       patentList.join('\n') + '\n\n</details>',
     ...(softwareList.length ? [
-      '**' + text(t.ip.work) + '** · ' + link(labels.software, site + '#copyrights'),
-      text(t.ip.softwareNote),
+      '**' + text(labels.work) + '** · ' + link(labels.software, site + '#copyrights'),
+      text(labels.softwareNote),
       softwareList.join('\n')
     ] : [])
   ].join('\n\n') + '\n';
